@@ -1,0 +1,8 @@
+{
+  "name": "Corretor Abelardo Ferrari — Imóveis & Lançamentos",
+  "description": "Plataforma premium de lançamentos imobiliários e consultoria especializada por Abelardo Ferrari (@corretor.abelardoferrari), com inteligência artificial e simulação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
